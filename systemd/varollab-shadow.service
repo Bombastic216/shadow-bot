@@ -1,0 +1,27 @@
+[Unit]
+Description=VAROLLAB shadow trading monitor (virtual only, public data)
+After=network-online.target
+Wants=network-online.target
+# Isolated from the existing trading backend. Do not bind, require, or EnvironmentFile that service.
+
+[Service]
+Type=oneshot
+User=vshadow
+Group=vshadow
+WorkingDirectory=/opt/varollab-shadow
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/opt/varollab-shadow/bin/shadow-run
+Nice=10
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/var/lib/varollab-shadow /var/log/varollab-shadow
+ProtectKernelTunables=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+MemoryMax=256M
+# No EnvironmentFile. No API keys. No order endpoints.
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,18 @@
+#!/usr/bin/python3
+import sys
+from pathlib import Path
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from shadow.engine import ShadowEngine
+
+def main():
+    db = Path("/var/lib/varollab-shadow/shadow.db")
+    # allow override for local tests
+    if len(sys.argv) > 1 and sys.argv[1].startswith("--db="):
+        db = Path(sys.argv[1].split("=", 1)[1])
+    eng = ShadowEngine(ROOT, db)
+    r = eng.run_once()
+    print("ok", r["now"], "start", r["start"], flush=True)
+
+if __name__ == "__main__":
+    main()

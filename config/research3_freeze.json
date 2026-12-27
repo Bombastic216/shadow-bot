@@ -1,0 +1,293 @@
+{
+  "frozen_at": "2026-12-01 23:55:39 +03",
+  "prereg_sha256": "8d803d517352e3b1a84ebb615526479d213945ac083861a1957f943cd78b3ce1",
+  "prereg_file": "STRATEJI-ARASTIRMA-3-ONKAYIT.md",
+  "windows": {
+    "train": {
+      "start": "2021-07-01 03:00",
+      "end": "2023-01-01 03:00"
+    },
+    "val": {
+      "start": "2023-01-01 03:00",
+      "end": "2024-01-01 03:00"
+    },
+    "oos": {
+      "start": "2024-01-01 03:00",
+      "end": "2024-10-01 03:00"
+    }
+  },
+  "cost": "taker_5_5_slip15",
+  "selected": [
+    {
+      "spec": "H1_lb5_sl2.5_tr3.5_1h",
+      "hyp": "H1_pull_trail",
+      "tf": "1h",
+      "train_n": 449,
+      "val_n": 293,
+      "train_med_pf": 0.7574065235065839,
+      "val_med_pf": 0.8162940626433727,
+      "train_mean_exp_R": -0.03810853431674563,
+      "val_mean_exp_R": 0.045959835951261685,
+      "loose_ok": true,
+      "status": "selected",
+      "neighbors": [
+        {
+          "spec": "H1_lb5_sl2.5_tr3.5_1h",
+          "train_med_pf": 0.7574065235065839
+        },
+        {
+          "spec": "H1_lb3_sl2.5_tr3.5_1h",
+          "train_med_pf": 0.7998118242416249
+        },
+        {
+          "spec": "H1_lb5_sl1.5_tr3.5_1h",
+          "train_med_pf": 0.8587809674394025
+        },
+        {
+          "spec": "H1_lb5_sl2.5_tr2.5_1h",
+          "train_med_pf": 0.8095615117742551
+        }
+      ],
+      "neighbor_pf_min": 0.7574065235065839,
+      "neighbor_pf_max": 0.8587809674394025,
+      "neighbor_spread": 0.10137444393281858
+    },
+    {
+      "spec": "H1_lb3_sl2.5_tr3.5_4h",
+      "hyp": "H1_pull_trail",
+      "tf": "4h",
+      "train_n": 88,
+      "val_n": 82,
+      "train_med_pf": 1.034736924998247,
+      "val_med_pf": 1.5495223462907346,
+      "train_mean_exp_R": 0.31880933482312435,
+      "val_mean_exp_R": 0.17990713242030817,
+      "loose_ok": true,
+      "status": "selected",
+      "neighbors": [
+        {
+          "spec": "H1_lb3_sl2.5_tr3.5_4h",
+          "train_med_pf": 1.034736924998247
+        },
+        {
+          "spec": "H1_lb3_sl1.5_tr3.5_4h",
+          "train_med_pf": 1.0671447067986473
+        },
+        {
+          "spec": "H1_lb3_sl2.5_tr2.5_4h",
+          "train_med_pf": 0.9212000158788853
+        },
+        {
+          "spec": "H1_lb5_sl2.5_tr3.5_4h",
+          "train_med_pf": 0.9262811017690609
+        }
+      ],
+      "neighbor_pf_min": 0.9212000158788853,
+      "neighbor_pf_max": 1.0671447067986473,
+      "neighbor_spread": 0.14594469091976192
+    },
+    {
+      "hyp": "H1_pull_trail",
+      "tf": "1d",
+      "status": "no_eligible",
+      "candidates": [
+        {
+          "spec": "H1_lb3_sl2.0_tr3.5_1d",
+          "hyp": "H1_pull_trail",
+          "tf": "1d",
+          "train_n": 18,
+          "val_n": 19,
+          "train_med_pf": null,
+          "val_med_pf": null,
+          "train_mean_exp_R": -0.12942968767301236,
+          "val_mean_exp_R": 0.3279901890677997,
+          "loose_ok": false
+        }
+      ]
+    },
+    {
+      "spec": "H2_n60_adx20_tr4.5_1h",
+      "hyp": "H2_trend_adx",
+      "tf": "1h",
+      "train_n": 179,
+      "val_n": 102,
+      "train_med_pf": 1.2276762404924597,
+      "val_med_pf": 1.6135953052163807,
+      "train_mean_exp_R": 0.1136832317369675,
+      "val_mean_exp_R": 0.15181589045101565,
+      "loose_ok": true,
+      "status": "selected",
+      "neighbors": [
+        {
+          "spec": "H2_n60_adx20_tr4.5_1h",
+          "train_med_pf": 1.2276762404924597
+        },
+        {
+          "spec": "H2_n40_adx20_tr4.5_1h",
+          "train_med_pf": 0.9742052296135066
+        },
+        {
+          "spec": "H2_n60_adx20_tr3.5_1h",
+          "train_med_pf": 1.1638094686832514
+        },
+        {
+          "spec": "H2_n60_adx25_tr4.5_1h",
+          "train_med_pf": 0.9854363407922283
+        }
+      ],
+      "neighbor_pf_min": 0.9742052296135066,
+      "neighbor_pf_max": 1.2276762404924597,
+      "neighbor_spread": 0.2534710108789531
+    },
+    {
+      "spec": "H2_n60_adx25_tr3.5_4h",
+      "hyp": "H2_trend_adx",
+      "tf": "4h",
+      "train_n": 53,
+      "val_n": 29,
+      "train_med_pf": 0.7211948779116099,
+      "val_med_pf": 4.794961958086836,
+      "train_mean_exp_R": 0.06352099788157971,
+      "val_mean_exp_R": 0.22299814281276867,
+      "loose_ok": true,
+      "status": "selected",
+      "neighbors": [
+        {
+          "spec": "H2_n60_adx25_tr3.5_4h",
+          "train_med_pf": 0.7211948779116099
+        },
+        {
+          "spec": "H2_n40_adx25_tr3.5_4h",
+          "train_med_pf": 0.6958887450187935
+        },
+        {
+          "spec": "H2_n60_adx20_tr3.5_4h",
+          "train_med_pf": 0.7917057958261514
+        },
+        {
+          "spec": "H2_n60_adx25_tr4.5_4h",
+          "train_med_pf": 1.588043340818307
+        }
+      ],
+      "neighbor_pf_min": 0.6958887450187935,
+      "neighbor_pf_max": 1.588043340818307,
+      "neighbor_spread": 0.8921545957995135
+    },
+    {
+      "hyp": "H2_trend_adx",
+      "tf": "1d",
+      "status": "no_eligible",
+      "candidates": [
+        {
+          "spec": "H2_n40_adx20_tr3.5_1d",
+          "hyp": "H2_trend_adx",
+          "tf": "1d",
+          "train_n": 11,
+          "val_n": 12,
+          "train_med_pf": null,
+          "val_med_pf": null,
+          "train_mean_exp_R": 0.6735509681467745,
+          "val_mean_exp_R": 0.2488066498842183,
+          "loose_ok": false
+        }
+      ]
+    },
+    {
+      "spec": "H3_bb2.0_rsi30_sl2.0_1h",
+      "hyp": "H3_meanrev",
+      "tf": "1h",
+      "train_n": 121,
+      "val_n": 125,
+      "train_med_pf": 0.9064687544987718,
+      "val_med_pf": 0.8847849498264656,
+      "train_mean_exp_R": -0.048115701730948646,
+      "val_mean_exp_R": -0.10510938922356673,
+      "loose_ok": true,
+      "status": "selected",
+      "neighbors": [
+        {
+          "spec": "H3_bb2.0_rsi30_sl2.0_1h",
+          "train_med_pf": 0.9064687544987718
+        },
+        {
+          "spec": "H3_bb2.0_norsi_sl2.0_1h",
+          "train_med_pf": 0.8696270591782161
+        },
+        {
+          "spec": "H3_bb2.0_rsi30_sl1.5_1h",
+          "train_med_pf": 1.2305938228851827
+        },
+        {
+          "spec": "H3_bb2.5_rsi30_sl2.0_1h",
+          "train_med_pf": 1.0123137427597606
+        }
+      ],
+      "neighbor_pf_min": 0.8696270591782161,
+      "neighbor_pf_max": 1.2305938228851827,
+      "neighbor_spread": 0.36096676370696656
+    },
+    {
+      "spec": "H3_bb2.0_norsi_sl2.0_4h",
+      "hyp": "H3_meanrev",
+      "tf": "4h",
+      "train_n": 76,
+      "val_n": 69,
+      "train_med_pf": 1.2997530965315083,
+      "val_med_pf": 0.9923249050931864,
+      "train_mean_exp_R": 0.06420835431618444,
+      "val_mean_exp_R": -0.06087580700742536,
+      "loose_ok": true,
+      "status": "selected",
+      "neighbors": [
+        {
+          "spec": "H3_bb2.0_norsi_sl2.0_4h",
+          "train_med_pf": 1.2997530965315083
+        },
+        {
+          "spec": "H3_bb2.0_norsi_sl1.5_4h",
+          "train_med_pf": 0.8191313316608005
+        },
+        {
+          "spec": "H3_bb2.0_rsi30_sl2.0_4h",
+          "train_med_pf": 0.3666717544346724
+        },
+        {
+          "spec": "H3_bb2.5_norsi_sl2.0_4h",
+          "train_med_pf": 0.6525824846288395
+        }
+      ],
+      "neighbor_pf_min": 0.3666717544346724,
+      "neighbor_pf_max": 1.2997530965315083,
+      "neighbor_spread": 0.9330813420968358
+    },
+    {
+      "hyp": "H3_meanrev",
+      "tf": "1d",
+      "status": "no_eligible",
+      "candidates": [
+        {
+          "spec": "H3_bb2.0_norsi_sl2.0_1d",
+          "hyp": "H3_meanrev",
+          "tf": "1d",
+          "train_n": 11,
+          "val_n": 19,
+          "train_med_pf": null,
+          "val_med_pf": null,
+          "train_mean_exp_R": -0.01223105203199996,
+          "val_mean_exp_R": -0.23460508758795015,
+          "loose_ok": false
+        }
+      ]
+    }
+  ],
+  "selected_keys": [
+    "H1_lb5_sl2.5_tr3.5_1h",
+    "H1_lb3_sl2.5_tr3.5_4h",
+    "H2_n60_adx20_tr4.5_1h",
+    "H2_n60_adx25_tr3.5_4h",
+    "H3_bb2.0_rsi30_sl2.0_1h",
+    "H3_bb2.0_norsi_sl2.0_4h"
+  ],
+  "note": "Parameters frozen. Official OOS has not been run yet at this timestamp.",
+  "content_sha256": "c96617f8ffc140574f674456f256fe5b462a5671a3e83741686e110763ca24ba"
+}

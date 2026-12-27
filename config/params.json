@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "name": "varollab-shadow",
+  "symbols": ["BTCUSDT", "ETHUSDT", "SOLUSDT"],
+  "interval": "4h",
+  "interval_ms": 14400000,
+  "planned_horizon_months": 9,
+  "strategies": {
+    "H1_lb3_sl2.5_tr3.5_4h": {
+      "hyp": "H1_pull_trail",
+      "tf": "4h",
+      "lookback": 3,
+      "sl_atr": 2.5,
+      "trail_k": 3.5,
+      "ema_len": 20
+    },
+    "H2_n60_adx25_tr3.5_4h": {
+      "hyp": "H2_trend_adx",
+      "tf": "4h",
+      "donchian_n": 60,
+      "adx_min": 25.0,
+      "trail_k": 3.5,
+      "slope_bars": 10,
+      "vol_lo": 0.75,
+      "vol_hi": 2.0,
+      "adx_len": 14,
+      "ema_slope_len": 50
+    }
+  },
+  "allowed_freeze_keys": ["H1_lb3_sl2.5_tr3.5_4h", "H2_n60_adx25_tr3.5_4h"],
+  "risk": {
+    "start_usdt_per_book": 1000.0,
+    "book_structure": "independent_per_strategy_symbol",
+    "comment": "Round-3 backtest ran each symbol with its own 1000 USDT book. Shadow keeps 6 independent books (2 strategies x 3 symbols).",
+    "risk_pct": 0.5,
+    "lev_cap": 2.0,
+    "daily_loss_pct": 2.0,
+    "max_trades_day": 5,
+    "max_consec_loss": 3,
+    "max_positions_per_book": 1,
+    "dd_stop_pct_book": 15.0,
+    "dd_stop_pct_strategy": 15.0,
+    "dd_stop_combined_both_strategies": false,
+    "dd_stop_comment": "A book stops at 15% DD. A strategy (sum of its 3 books, start 3000) stops at 15% combined DD, which also stops its remaining books. The other strategy is not stopped. Combined six-book DD is reported only. History is never deleted."
+  },
+  "costs": {
+    "fee_entry": 0.0005,
+    "fee_exit": 0.0005,
+    "slippage": 0.00015,
+    "name": "taker_5_5_slip15"
+  },
+  "regime": {
+    "sma_len": 200,
+    "slope_days": 20,
+    "definition": "bull: last closed daily close>SMA200 and SMA200 rising over 20 days; bear: mirror; else sideways"
+  },
+  "freeze_file": "config/research3_freeze.json",
+  "expected_freeze_file_sha256": "20d2f010c0fd511393aa1bc9127b7a5a93d57c3a63d2d77de29b86d91ae9ad5d",
+  "expected_freeze_content_sha256": "c96617f8ffc140574f674456f256fe5b462a5671a3e83741686e110763ca24ba"
+}

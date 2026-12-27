@@ -1,0 +1,13 @@
+[Unit]
+Description=Run VAROLLAB shadow monitor every 5 minutes
+# Isolated timer; does not modify the existing trading backend.
+
+[Timer]
+OnBootSec=1min
+OnUnitActiveSec=5min
+AccuracySec=30s
+Persistent=true
+Unit=varollab-shadow.service
+
+[Install]
+WantedBy=timers.target

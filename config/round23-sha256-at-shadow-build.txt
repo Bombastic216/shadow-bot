@@ -1,0 +1,5 @@
+9317293c9c2dead317a48dd07c9bfbe2397ddd2dfe9c676976dec3b6f0eb58d5  /workspace/varol-ai-trading-bot/STRATEJI-ARASTIRMA-2.md
+b549f380edd6f41c2bc739dd9738f055b9928d0d0bd9a9b0d795a67ed045f885  /workspace/varol-ai-trading-bot/STRATEJI-ARASTIRMA-3.md
+8d803d517352e3b1a84ebb615526479d213945ac083861a1957f943cd78b3ce1  /workspace/varol-ai-trading-bot/STRATEJI-ARASTIRMA-3-ONKAYIT.md
+f5de4ce299bdfb72e8f99bd694c2a52c766e025759beb34a88319092cbff2191  /workspace/varol-ai-trading-bot/results/research2.json
+0e076939279f84d3d3cc531070e8c7d7dc65adc2192b166dd209d23dc75a35bf  /workspace/varol-ai-trading-bot/results/research3.json
